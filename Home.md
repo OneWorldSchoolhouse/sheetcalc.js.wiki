@@ -5,9 +5,9 @@ This is the wiki pages for the SheetCalc Runtime.
 
 Dependencies
 ---------------------
-* [JavaScript]()
-* [TypeScript]()
-* [C#]()
+* [JavaScript](https://github.com/OneWorldSchoolhouse/sheetcalc.js/wiki/JavaScript)
+* [TypeScript](https://github.com/OneWorldSchoolhouse/sheetcalc.js/wiki/TypeScript)
+* [C#](https://github.com/OneWorldSchoolhouse/sheetcalc.js/wiki/CSharp)
 
 Usage
 --------------------------
