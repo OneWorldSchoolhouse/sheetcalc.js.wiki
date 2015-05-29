@@ -1,6 +1,21 @@
-# sheetCalc-Runtime
+SheetCalc Runtime
+========================================================
 
-This is the wiki pages for the sheetCalc-Runtime. Select a Version to continue:
+This is the wiki pages for the SheetCalc Runtime.
 
-V1.0.x
+Dependencies
+---------------------
+* [JavaScript]()
+* [TypeScript]()
+* [C#]()
 
+Usage
+--------------------------
+SheetCalc is simple to use once it is included into your project
+* Get/Set a cell value with `sheetCalc.WorkBook.sheetname.cellRef.Value()`
+* If you are using the sheetCalc Model design, you are able to load/set a whole object by calling:
+  ```JavaScript
+  var model = sheetCalc.WorkBook.sheetname.cellRef.GetModel()
+  // or
+  sheetCalc.WorkBook.sheetname.cellRef.SetModel(model)
+  ```
