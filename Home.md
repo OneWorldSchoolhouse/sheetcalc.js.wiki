@@ -19,3 +19,4 @@ SheetCalc is simple to use once it is included into your project
   // or
   sheetCalc.WorkBook.sheetname.cellRef.SetModel(model)
   ```
+[About](https://github.com/OneWorldSchoolhouse/sheetcalc.js/wiki/About)
